@@ -21,7 +21,6 @@ This repository contains the official implementation of the paper:
 - [Dataset Preparation](#dataset-preparation)
 - [Training](#training)
 - [Testing](#testing)
-- [Experimental Results](#experimental-results)
 - [Citation](#citation)
 - [License](#license)
 
@@ -256,28 +255,6 @@ CUDA_VISIBLE_DEVICES=0 python tools/test.py \
     pretrained/GLH-water/iter_120000.pth \
     --show-dir work_dirs/vis_results
 ```
-
-## Experimental Results
-
-### GLH-water Dataset
-
-| Method | IoU (%) | F-score (%) | Precision (%) | Recall (%) |
-|--------|---------|-------------|---------------|------------|
-| DeepLabV3+ | 85.15 | 92.01 | 90.16 | 93.83 |
-| HRNet-W48 | 86.95 | 92.64 | 94.42 | 90.76 |
-| MANet | 87.37 | 92.82 | 93.74 | 91.88 |
-| SegFormer | 88.07 | 93.19 | 93.61 | 92.71 |
-| **DSBG-Net (Ours)** | **91.00** | **95.29** | **94.47** | **96.11** |
-
-### LoveDA Dataset (Water Class)
-
-| Method | IoU (%) | F-score (%) | Precision (%) | Recall (%) |
-|--------|---------|-------------|---------------|------------|
-| DeepLabV3+ | 71.96 | 83.39 | 83.60 | 83.10 |
-| HRNet-W48 | 74.25 | 84.49 | 88.10 | 81.21 |
-| MANet | 72.79 | 84.05 | 83.70 | 84.58 |
-| SegFormer | 73.32 | 84.46 | 85.29 | 83.87 |
-| **DSBG-Net (Ours)** | **78.13** | **87.72** | **89.84** | **85.70** |
 
 ## Citation
 
