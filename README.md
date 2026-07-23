@@ -32,16 +32,16 @@ DSBG-Net addresses these challenges through three innovative modules built on to
 
 ## Model Architecture
 
-DSBG-Net builds upon the DeepLabV3+ framework with a ResNet-50 backbone and introduces three key modules in the decode head:
+DSBG-Net builds upon the DeepLabV3+ framework with a ResNet-50 backbone. The decode head retains the original ASPP structure and extends it with three key modules:
 
 ### 1. Direction-aware Snake Convolution (DSConv)
 
-Standard convolution kernels have fixed receptive fields that struggle to capture the elongated, curvilinear structures of rivers and streams. DSConv introduces **deformable serpentine sampling** along two orthogonal directions (horizontal and vertical):
+Standard convolution kernels have fixed receptive fields that struggle to capture the elongated, curvilinear structures of rivers and streams. DSBG-Net extends the ASPP decoder head by **inserting two additional parallel branches** — one horizontal and one vertical — based on direction-aware snake convolution (DSConv), alongside the standard dilated convolution branches:
 
 - A learnable offset predictor generates per-pixel spatial offsets conditioned on the input features.
 - The offsets are decomposed into x-axis (horizontal branch) and y-axis (vertical branch) components.
 - Each branch performs bilinear grid sampling along its designated direction with boundary padding, allowing the convolution to follow the geometry of elongated water bodies rather than being constrained to a regular grid.
-- The two directional branches are concatenated and projected back to the target channel dimension.
+- The two directional branches are concatenated and projected back to the target channel dimension, then fused with the outputs of all other ASPP branches.
 
 ### 2. Branch Attention Module (BAM)
 
