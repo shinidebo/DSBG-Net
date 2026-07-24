@@ -1,7 +1,3 @@
-"""
-BoundaryLossWrapper - Boundary Loss Wrapper (边界损失封装)
-在边界区域对交叉熵损失进行加权，增强模型对边界的分割能力。
-"""
 import torch
 import torch.nn.functional as F
 from torch import nn

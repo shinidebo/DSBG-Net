@@ -1,7 +1,3 @@
-"""
-GGPA - Global Guided Pyramid Attention + Residual Enhancement (全局引导金字塔注意力+残差增强)
-包含方向感知注意力、线性全局注意力、金字塔注意力以及残差增强模块。
-"""
 import torch
 import torch.nn as nn
 import torch.nn.functional as F

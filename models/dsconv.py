@@ -1,7 +1,3 @@
-"""
-DSConv - Direction-aware Snake Convolution Module (方向蛇形采样卷积)
-通过可变形采样实现沿水平/垂直方向的蛇形卷积操作。
-"""
 import torch
 import torch.nn.functional as F
 from torch import nn

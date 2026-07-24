@@ -1,7 +1,3 @@
-"""
-DSASPPHead - Basic DS-ASPP Head (基础方向蛇形ASPP头)
-将DSConv集成到ASPP结构中，作为DSASPPHeadBA_GGPA的简化参考版本。
-"""
 import torch
 import torch.nn.functional as F
 from torch import nn

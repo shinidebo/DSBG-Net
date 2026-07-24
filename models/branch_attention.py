@@ -1,7 +1,3 @@
-"""
-BranchAttention - Branch Attention Module (分支注意力模块)
-对多个分支特征进行全局池化后通过FC层生成注意力权重，实现自适应分支加权。
-"""
 import torch
 from torch import nn
 

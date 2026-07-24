@@ -1,8 +1,3 @@
-"""
-DSASPPHeadBA_GGPA - DSASPP Head with Branch Attention and GGPA (主解码头)
-结合方向蛇形卷积(DSConv)、分支注意力(BAM)和全局引导金字塔注意力(GGPA)的解码头。
-这是DSBG-Net模型的核心解码头模块。
-"""
 import torch
 import torch.nn.functional as F
 from mmcv.cnn import ConvModule
