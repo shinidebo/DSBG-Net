@@ -61,14 +61,6 @@ Effective water segmentation requires both local texture discrimination and scen
 - **Global Guidance Fusion**: The global guidance vector predicts per-scale fusion weights via an MLP. These weights produce a weighted sum of the local pyramid features, and the broadcast global feature map is added.
 - **Residual Gating**: The final output applies residual enhancement with a learnable scalar gate initialized to zero, ensuring the module approaches identity mapping at the start of training for stable optimization.
 
-### Loss Functions
-
-The training uses a combination of three losses:
-
-- **Cross-Entropy Loss** with class-weighted supervision (water class weighted 2× to handle class imbalance)
-- **Dice Loss** for region-level overlap optimization
-- **Boundary Loss** (custom `BoundaryLossWrapper`) that applies cross-entropy loss only at boundary regions where label transitions occur, enhancing boundary delineation
-
 ## Repository Structure
 
 ```
